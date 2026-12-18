@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Makaranda 👋</h1>
+<h1 align="center">Hi, I'm Makaranda 👋</h1>
 <h3 align="center">Full-Stack Developer · Laravel · React / Vue · Python & AI</h3>
 
 <p align="center">
